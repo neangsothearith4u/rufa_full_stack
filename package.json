@@ -1,0 +1,36 @@
+{
+  "name": "nextjs-2fa-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@types/pg": "^8.20.0",
+    "axios": "^1.7.7",
+    "bcryptjs": "^2.4.3",
+    "jose": "^5.9.6",
+    "js-cookie": "^3.0.5",
+    "next": "15.0.0",
+    "next-auth": "^4.24.10",
+    "otpauth": "^9.3.6",
+    "pg": "^8.20.0",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/js-cookie": "^3.0.6",
+    "@types/node": "^20",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "eslint": "^8",
+    "eslint-config-next": "15.0.0",
+    "typescript": "^5"
+  }
+}
